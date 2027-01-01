@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this preprint, please use the metadata below."
+title: "Hayes's (2017) Spectral Towers Reach Every Countable Height, Even for Mixing Actions"
+type: article
+authors:
+  - family-names: "Goel"
+    given-names: "Dave"
+    orcid: "https://orcid.org/0009-0008-7568-1943"
+version: "v1"
+date-released: 2027-01-01
+doi: "10.5281/zenodo.25867788"
+repository-code: "https://github.com/david44hello/paper_spectral_tower_heights"
